@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+  </head>
+  <body>
+    <div id="heading">
+      <button id="btn1">Add student</button>
+    </div>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Roll No</th>
+          <th>Name</th>
+          <th>class</th>
+          <th>Address</th>
+          <th>E-mail</th>
+          <th>Phone No</th>
+          <th>section</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div id="popup" style="display: none;">
+      <form class="popup-body" id="form">
+        <span class="cross">&times;</span>
+
+        <input type="text" name="name" placeholder="Enter you name" required />
+        <input
+          type="text"
+          name="class"
+          placeholder="Enter you class"
+          required
+        />
+        <input
+          type="text"
+          name="Address"
+          placeholder="Enter you Address"
+          required
+        />
+        <input
+          type="text"
+          name="EMail"
+          placeholder="Enter you E-mail"
+          required
+        />
+        <input
+          type="text"
+          name="PhoneNo"
+          placeholder="Enter you PhoneNo"
+          required
+        />
+        <input
+          type="text"
+          name="section"
+          placeholder="Enter you section"
+          required
+        />
+        <button>Add student</button>
+      </form>
+    </div>
+    <div id="editPopup" style="display: none;">
+      <form class="popup-body" id="edit-form">
+        <span class="cross1">&times;</span>
+
+        <input type="text" name="name" placeholder="Enter you name" required />
+        <input
+          type="text"
+          name="class"
+          placeholder="Enter you class"
+          required
+        />
+        <input
+          type="text"
+          name="Address"
+          placeholder="Enter you Address"
+          required
+        />
+        <input
+          type="text"
+          name="EMail"
+          placeholder="Enter you E-mail"
+          required
+        />
+        <input
+          type="text"
+          name="PhoneNo"
+          placeholder="Enter you PhoneNo"
+          required
+        />
+        <input
+          type="text"
+          name="section"
+          placeholder="Enter you section"
+          required
+        />
+        <button>Add student</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
